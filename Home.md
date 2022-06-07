@@ -1,14 +1,15 @@
 
 # How-To Guide
-## system
+### system
 * [add connection](https://github.com/containers/podman-tui/wiki/system---add-connection): add a new connection (SSH,Unix socket) to the podman environment
 
-## pods
+### pods
 
-## containers
+### containers
 
-## volumes
+### volumes
 
-## images
+### images
+* [search/pull](https://github.com/containers/podman-tui/wiki/image---search-pull): search and pull images
 
-## networks
+### networks
