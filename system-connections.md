@@ -1,4 +1,4 @@
-# Add a new connection
+# add connection
 
 In order to add new connection to your podman machine/system:
 * press **F2** to switch to system page
