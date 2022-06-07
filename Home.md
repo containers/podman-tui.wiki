@@ -1,3 +1,3 @@
 
 # How-To Guide
-* [system connection](#system-connections): manage connections (add,remove, set default) to Podman system/machine
+* [system connection](https://github.com/containers/podman-tui/wiki/system-connections): manage connections (add,remove, set default) to Podman system/machine
