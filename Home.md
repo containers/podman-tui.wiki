@@ -1,3 +1,3 @@
 
 # How-To Guide
-* system connection: add/remove connection to Podman system/machine
+* system connection: manage connections (add,remove, set default) to Podman system/machine
