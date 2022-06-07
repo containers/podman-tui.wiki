@@ -6,6 +6,8 @@ In order to add new connection to your podman machine/system:
 * enter new system connection information.
   * **SSH connection**
 
+    If the SSH key has a passphrase, then you need to set and export **CONTAINER_PASSPHRASE=\<password\>** variable before running the application.
+
     ![SSH connection](https://user-images.githubusercontent.com/5696685/172434043-bf7464c2-7c4e-4c5a-a658-0258c783f5dc.png)
 
   * **UNIX socket**
