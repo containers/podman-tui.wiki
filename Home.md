@@ -1,14 +1,14 @@
 
 # How-To Guide
-## system view/page
+## system
 * [add connection](https://github.com/containers/podman-tui/wiki/system---add-connection): add a new connection (SSH,Unix socket) to the podman environment
 
-## pods view/page
+## pods
 
-## containers view/page
+## containers
 
-## volumes view/page
+## volumes
 
-## imges view/page
+## images
 
-## networks view/page
+## networks
