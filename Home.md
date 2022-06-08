@@ -9,6 +9,7 @@
 
 ### volumes
 * [create](https://github.com/containers/podman-tui/wiki/volume-create): create a new volume
+* [inspect](https://github.com/containers/podman-tui/wiki/volume-inspect): display detailed volume information
 
 ### images
 * [search/pull](https://github.com/containers/podman-tui/wiki/image---search-pull): search and pull images
