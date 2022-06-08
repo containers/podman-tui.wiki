@@ -11,7 +11,7 @@
 * [create](https://github.com/containers/podman-tui/wiki/volume-create): create a new volume
 * [inspect](https://github.com/containers/podman-tui/wiki/volume-inspect): display detailed volume information
 * [remove](https://github.com/containers/podman-tui/wiki/volume-remove): remove an existing volume
-* [prune](https://github.com/containers/podman-tui/wiki/volume-prune): remove an existing volume
+* [prune](https://github.com/containers/podman-tui/wiki/volume-prune): volumes that are not currently owned by a container will be removed
 
 ### images
 * [search/pull](https://github.com/containers/podman-tui/wiki/image---search-pull): search and pull images
